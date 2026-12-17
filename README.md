@@ -9,11 +9,17 @@ The papers focus on practical techniques, implementation trade-offs, performance
 - [Clustered Geometry and Partitioned TLAS Launch in DirectX 12, Standardizing RTX Mega Geometry](dx_clusters_and_ptlas/)
 - [Real-Time Path Tracing in Games — Best Practices for Performance and Scalability](pt_performance_whitepaper/)
 
+## Blogs and demo articles
+
+Shorter articles that walk through NVIDIA RTX demos and sample code.
+
+- [Into the Woods: Bringing Animated Forests to Real-Time Path Tracing](blogs_demos/forest_blog/)
+
 ## License
 
 Copyright © 2026 NVIDIA Corporation.
 
-Except where otherwise noted, the whitepapers, translations, and
+Except where otherwise noted, the whitepapers, articles, translations, and
 accompanying figures in this repository are licensed under the
 [Creative Commons Attribution 4.0 International License](LICENSE).
 
